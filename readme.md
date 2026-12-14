@@ -1,6 +1,6 @@
 # Movie Recommender
 
-Recommends similar movies using text vectorisation and cosine similarity, with a Streamlit app.
+A content-based movie recommender built in Python. It combines details about each movie, such as its genres, keywords, cast, director and overview, turns that text into vectors with CountVectorizer, and uses cosine similarity to find the closest matches. You pick a movie in the Streamlit app and it suggests similar ones.
 
 ## How to run
 1. Download the dataset: https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata
